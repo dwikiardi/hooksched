@@ -4,27 +4,30 @@ declare(strict_types=1);
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
+#[Fillable([
+    'user_id',
+    'source_type',
+    'source_input',
+    'generated_script',
+    'video_status',
+    'video_r2_key',
+    'video_duration_sec',
+    'error_log',
+])]
 class ContentProject extends Model
 {
     /** @use HasFactory<\Database\Factories\ContentProjectFactory> */
     use HasFactory;
 
-    protected $fillable = [
-        'user_id',
-        'source_type',
-        'source_input',
-        'generated_script',
-        'video_status',
-        'video_r2_key',
-        'video_duration_sec',
-        'error_log',
-    ];
-
+    /**
+     * @return array<string, string>
+     */
     protected function casts(): array
     {
         return [
