@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Dashboard — HookSched</title>
+    <link rel="icon" href="{{ asset('favicon.png') }}" type="image/png">
     @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     @endif
@@ -12,7 +13,7 @@
     <header class="border-b border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900">
         <div class="mx-auto flex h-14 max-w-3xl items-center justify-between px-4">
             <a href="{{ route('dashboard') }}" class="flex items-center gap-2.5">
-                <span aria-hidden="true" class="grid size-7 place-items-center rounded-md bg-zinc-900 text-[13px] font-semibold text-white dark:bg-zinc-100 dark:text-zinc-900">H</span>
+                <img src="{{ asset('img/logo-mark.png') }}" alt="" width="32" height="32" class="size-8 rounded-lg">
                 <span class="text-[15px] font-semibold tracking-tight">HookSched</span>
             </a>
 
