@@ -8,13 +8,20 @@
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     @endif
 </head>
-<body class="h-full bg-zinc-50 text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100">
-    <main class="flex min-h-full flex-col items-center justify-center px-4 py-12">
-        <div class="w-full max-w-sm">
-            <a href="/" class="mb-8 block text-lg font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">HookSched</a>
+<body class="min-h-dvh bg-zinc-100 text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100">
+    <div class="flex min-h-dvh flex-col items-center justify-center px-4 py-10">
+        <div class="w-full max-w-[22rem]">
+            <a href="/" class="mb-6 flex items-center gap-2.5">
+                <span aria-hidden="true" class="grid size-7 place-items-center rounded-md bg-zinc-900 text-[13px] font-semibold text-white dark:bg-zinc-100 dark:text-zinc-900">H</span>
+                <span class="text-[15px] font-semibold tracking-tight">HookSched</span>
+            </a>
 
-            @yield('content')
+            <div class="rounded-xl border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-900">
+                @yield('content')
+            </div>
+
+            <p class="mt-6 text-center text-xs text-zinc-500">Write the hook, render the video, hit publish.</p>
         </div>
-    </main>
+    </div>
 </body>
 </html>
